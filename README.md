@@ -23,6 +23,7 @@
 - [Kiểm tra và cập nhật dữ liệu](#kiểm-tra-và-cập-nhật-dữ-liệu)
 - [Phương án công khai dự án](#phương-án-công-khai-dự-án)
 - [Nguồn và tài liệu tham chiếu](#nguồn-và-tài-liệu-tham-chiếu)
+- [Giấy phép](#giấy-phép)
 
 ## Cài đặt
 
@@ -233,4 +234,8 @@ Sau khi có URL HTTPS, kiểm tra trang Tổng quan, `/api/catalog`, hình của
 
 </details>
 
-Giấy phép mã nguồn được lưu tại [LICENSE](LICENSE).
+## Giấy phép
+
+Mã nguồn Sát Hạch Việt được phát hành theo [giấy phép MIT](LICENSE). Bạn có thể sử dụng, sửa đổi và phân phối lại mã nguồn khi giữ kèm thông báo bản quyền và văn bản giấy phép.
+
+Ngân hàng câu hỏi và hình minh họa được ghi nhận tại mục [Nguồn và tài liệu tham chiếu](#nguồn-và-tài-liệu-tham-chiếu). Phông Manrope đi kèm [giấy phép SIL Open Font License](public/fonts/OFL-Manrope.txt).
