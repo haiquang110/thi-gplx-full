@@ -23,7 +23,7 @@
 - [Kiểm tra và cập nhật dữ liệu](#kiểm-tra-và-cập-nhật-dữ-liệu)
 - [Phương án công khai dự án](#phương-án-công-khai-dự-án)
 - [Nguồn và tài liệu tham chiếu](#nguồn-và-tài-liệu-tham-chiếu)
-- [Giấy phép](#giấy-phép)
+- [Giấy phép và ghi nhận](#giấy-phép-và-ghi-nhận)
 
 ## Cài đặt
 
@@ -35,6 +35,8 @@ Tải dự án về máy.
 git clone https://github.com/haiquang110/thi-gplx-full.git
 cd thi-gplx-full
 ```
+
+Để cài từ bản phát hành, tải [ZIP mã nguồn v1.0.0](https://github.com/haiquang110/thi-gplx-full/releases/download/v1.0.0/sat-hach-viet-v1.0.0-source.zip), giải nén rồi chạy các lệnh bên dưới trong thư mục đã giải nén. [Trang phát hành v1.0.0](https://github.com/haiquang110/thi-gplx-full/releases/tag/v1.0.0)
 
 ### Chạy nhanh trên Windows
 
@@ -234,8 +236,10 @@ Sau khi có URL HTTPS, kiểm tra trang Tổng quan, `/api/catalog`, hình của
 
 </details>
 
-## Giấy phép
+## Giấy phép và ghi nhận
 
-Mã nguồn Sát Hạch Việt được phát hành theo [giấy phép MIT](LICENSE). Bạn có thể sử dụng, sửa đổi và phân phối lại mã nguồn khi giữ kèm thông báo bản quyền và văn bản giấy phép.
+Quang ([haiquang110](https://github.com/haiquang110), ʟᴀᴢᴀɴᴅᴏᴠᴇʀɪᴅᴇ) duy trì dự án và được ghi tên trong thông báo bản quyền. **Claude (Anthropic)** và **Codex (OpenAI)** được ghi nhận là công cụ AI hỗ trợ phát triển.
+
+Mã nguồn Sát Hạch Việt thuộc phạm vi cấp phép của dự án được phát hành theo [giấy phép MIT](LICENSE). Bạn có thể sử dụng, sửa đổi và phân phối lại mã nguồn khi giữ kèm thông báo bản quyền và văn bản giấy phép.
 
 Ngân hàng câu hỏi và hình minh họa được ghi nhận tại mục [Nguồn và tài liệu tham chiếu](#nguồn-và-tài-liệu-tham-chiếu). Phông Manrope đi kèm [giấy phép SIL Open Font License](public/fonts/OFL-Manrope.txt).
